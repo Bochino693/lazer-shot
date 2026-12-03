@@ -10,3 +10,5 @@ export_presets.cfg.bak
 *.idsig
 __pycache__/
 android/build/
+# chave de criptografia do ativador (NUNCA vai pro GitHub)
+tools/.chave_cripto.txt

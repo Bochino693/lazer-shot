@@ -118,6 +118,7 @@ default_bus_layout=""
 output_latency=100
 
 [autoload]
+Licenca="*res://autoload/Licenca.gd"
 
 Tela="*res://scripts/tela.gd"
 Estilo="*res://scripts/estilo.gd"
